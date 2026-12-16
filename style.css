@@ -1,0 +1,1799 @@
+:root {
+--dark: #19191B; 
+--gray:#47464b; 
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.img__logo {
+ width: 300px;
+ height: auto;
+ display: block;
+ margin-left: 0;
+}
+
+.logo__link,
+.logo__container a:first-child {
+  display: inline-block;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+* {
+ margin: 0;
+ padding: 0;
+}
+
+.body {
+font-family: "Playfair Display", sans-serif;
+}
+
+.logo {
+    padding-block: 15px;
+    width: 100%;
+    position: sticky;   /* Фіксує блок відносно вікна браузера */
+    top: 0;            /* Притискає блок до самого верху */
+    left: 0;           /* Притискає блок до лівого краю */     
+    z-index: 1000;     /* Гарантує, що шапка буде поверх усіх інших елементів сайту */
+}
+
+.logo__container {
+    max-width: 100% !important;
+    width: 100%;
+    padding-left: 15px !important;
+    padding-right: 25px;
+    margin: 0;
+}   
+
+.logo__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 20px 20px;
+    margin: 0;
+    max-width: 100%;
+    width: 100%;
+}
+
+.logo__list {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 35px;
+    padding: 0;
+    margin: 0;
+}
+
+ul {
+    list-style: none;
+}
+
+.logo__list-link {
+font-family: "Playfair Display", sans-serif;
+font-weight: 700;
+font-size: 17px;
+letter-spacing: -0.47px;
+white-space: nowrap;
+color: var(--dark);
+}
+
+a {
+text-decoration: none;    
+}
+
+.logo__list-link {
+    position: relative;
+    text-decoration: none;
+    padding-bottom: 10px;
+    transition: color 0.3s ease;;
+    color: var(--dark)
+
+}
+
+.logo__list-link:hover {
+    color: maroon;
+}
+
+.logo__list-link::after {
+ content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0; 
+    height: 2px; 
+    background-color: darkred; 
+    transition: width 0.3s ease;
+}
+   
+.logo__list-link:hover::after {
+    width: 100%;
+}
+
+.logo__button {
+  padding: 20px 45px;
+  text-transform: uppercase;
+  border-radius: 30px;
+  font-size: 22px;
+  font-weight: 700;
+  font-family: "Playfair Display", sans-serif;
+  letter-spacing: -0.53px;
+  color: black;
+  text-shadow: none;
+  background-color: transparent;
+  cursor: pointer;
+  box-shadow: transparent;
+  border: 2px solid black;
+  transition: 0.5s ease;
+  user-select: none;
+  white-space: nowrap;
+  margin-right: 0 !important;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.logo__button:hover,
+.logo__button:focus {
+   color: white;
+   background:#7d1e20;
+   border: 1px solid #7d1e20;
+   text-shadow: 0 0 5px white, 0 0 10px white, 0 0 20px white;
+   box-shadow: 0 0 5px #7d1e20, 0 0 20px #7d1e20, 0 0 50px #7d1e20, 0 0 100px #7d1e20;
+}
+
+.hero__text {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5ch;
+  align-items: center;
+}
+
+.hero__title {
+    text-wrap: balance;
+    max-inline-size: 25ch;
+    font-size: clamp(2rem, 5vw, 5rem);
+    margin-inline: auto;
+    color: white;
+    text-shadow: 0 1px 1px #000;
+    margin-bottom: 2rem;
+    font-family: "Benzin Bold", sans-serif;
+  }
+  
+  .hero__desk {
+    text-wrap: balance;
+    max-inline-size: 60ch;
+    font-size: 1.25rem;
+    font-weight: 300;
+    margin-inline: auto;
+    color: hsl(0 0% 80%);
+    margin-bottom: 3rem;
+  }
+  
+  .hero {
+    background: 
+      linear-gradient(#000d 0 0),
+      url("images/hero.photo.jpg");
+    background-size: cover;
+    background-position: center;
+    display: grid;
+    gap: 2ch;
+    place-content: center;
+    text-align: center;
+    min-height: 100vh;
+    width: 100%;
+  }
+
+@layer demo.support {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+  }
+
+  html {
+    block-size: 100%;
+  }
+
+  body {
+    min-block-size: 100%;
+    font-family: "Playfair Display", sans-serif;
+    display: grid;
+  }
+}
+
+.hero__button {
+  padding: 20px 45px;
+  text-transform: uppercase;
+  border-radius: 30px;
+  font-size: 22px;
+  font-weight: 700;
+  font-family: "Playfair Display", sans-serif;
+  letter-spacing: -0.53px;
+  color: white;
+  text-shadow: none;
+  background-color: transparent;
+  cursor: pointer;
+  box-shadow: transparent;
+  border: 2px solid white;
+  transition: 0.5s ease;
+  user-select: none;
+  white-space: nowrap;
+  display: inline-block; 
+  align-items: center;
+}
+
+.hero__button:hover,
+.hero__button:focus {
+   color: white;
+   background:#7d1e20;
+   border: 1px solid #7d1e20;
+   text-shadow: 0 0 5px white, 0 0 10px white, 0 0 20px white;
+   box-shadow: 0 0 5px #7d1e20, 0 0 20px #7d1e20, 0 0 50px #7d1e20, 0 0 100px #7d1e20;
+}
+
+.body {
+  background-color: #000;
+  color:white;
+  font-family: "Playfair Display", sans-serif;
+  margin: 0;
+}
+
+.about {
+  padding: 80px 20px;
+  background-color: #000;
+  color: white;
+}
+
+.about__container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.about__title {
+font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  color: white;
+  position: relative;
+  padding-bottom: 20px;
+  font-family: "Benzin Bold", Arial, sans-serif;
+}
+
+.about__title::after {
+content: "";
+  display: block;
+  width: 200px;
+  height: 2px;
+  background: #fff;
+  margin-top: 20px;
+} 
+  
+.about__content {
+  display: grid;
+  grid-template-columns: minmax(300px, 520px) 1fr;
+  gap: 25px;
+  align-items: center;
+  justify-content: center;
+}
+
+.about__image-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.about__img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  display: block;
+  transition: filter 0.4s ease, transform 0.4s ease;
+  box-shadow: 0 20px 60px rgba(255, 255, 255, 0.06);
+}
+
+.about__img:hover {
+  filter: grayscale(0%) contrast(1.1);
+  transform: scale(1.02);
+}
+
+.about__image-box {
+  position: relative;
+  width: auto;
+  display: inline-block;
+}
+
+.about__desc {
+  font-size: 1.4rem;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  line-height: 1.6;
+  color: hsl(0 0% 80%);
+  font-weight: 300;
+  margin: 0;
+  max-width: 540px;
+  border-left: 2px solid rgba(255, 255, 255, 0.3);
+  padding-left: 30px;
+}
+
+.about__desc::first-line {
+  color: #fff;
+}
+
+@font-face {
+    font-family: "Benzin Bold";
+    src: url("fonts/Benzin-Bold.woff2") format("woff2");
+    font-display: swap;
+}
+
+.about__stats {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  padding: 0;
+  margin: 40px 0 0;
+}
+
+.about__stats strong {
+  display: block;
+  font-family: "Benzin Bold", Arial, sans-serif;
+  font-size: 2rem;
+  color: #fff;
+}
+
+.about__stats span {
+ font-size: 0.9rem;
+  color: hsl(0 0% 65%);
+  text-transform: uppercase;
+  letter-spacing: 1px;  
+}
+
+.about__image-box,
+.about__desc {
+  animation: fadeUp 0.9s ease both;
+}
+
+.about__desc { animation-delay: 0.2s; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.portfolio {
+  padding: 80px 20px;
+  background-color: #000;
+  color: white;
+}
+
+.portfolio__container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.portfolio__title {
+ font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  color: white;
+  position: relative;
+  padding-bottom: 20px;
+  font-family: "Benzin Bold", Arial, sans-serif; 
+}
+
+.portfolio__text {
+  max-width: 1300px;     
+  font-size: 1.3rem;        
+  line-height: 1.6;
+  font-weight: 300;
+  color: hsl(0 0% 80%);
+  margin: 0 0 90px;          
+}
+
+@font-face {
+    font-family: "Benzin Bold";
+    src: url("fonts/Benzin-Bold.woff2") format("woff2");
+    font-display: swap;
+}
+
+.portfolio__title::after {
+content: "";
+  display: block;
+  width: 200px;
+  height: 2px;
+  background: #fff;
+  margin-top: 20px;
+} 
+
+.portfolio__swiper .swiper-wrapper {
+  transition-timing-function: linear !important;
+  will-change: transform; 
+}
+
+.swiper.portfolio__swiper {
+  overflow: visible;
+  padding: 0;
+  margin: 40px 0 0;
+}
+
+.portfolio__swiper .swiper-slide {
+ position: relative;
+   backface-visibility: hidden;            
+  border-radius: 8px;
+  transform: translateZ(0);
+  transition: box-shadow 0.4s ease;
+}
+.portfolio__swiper .swiper-slide img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  filter: grayscale(20%) contrast(1.05);
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.portfolio__swiper .swiper-slide:hover img {
+  transform: scale(1.08);
+  filter: grayscale(0%) contrast(1.1);
+}
+
+.portfolio__swiper .swiper-slide:hover {
+  z-index: 2;
+  box-shadow:
+   0 0 30px 6px  rgba(150, 10, 40, 0.9),   
+    0 0 70px 20px rgba(128, 0, 32, 0.65),   
+    0 0 140px 50px rgba(100, 0, 25, 0.4);
+}
+
+/* Секція послуг з фоновим зображенням */
+.services {
+  position: relative;
+  padding: 120px 20px;
+  background-image: url('images/5.1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #ffffff;
+}
+
+/* Напівпрозорий темний фільтр поверх зображення, щоб текст легко читався */
+.services__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.75); /* Регулюйте прозорість фейдера (0.75 - 75% чорного) */
+  z-index: 1;
+}
+
+.services__container {
+  position: relative;
+  z-index: 2; /* Ставимо контент вище фонового фільтра */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.services__title {
+  font-family: 'Benzin Bold', sans-serif;
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 700;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+}
+
+.services__title::after {
+content: "";
+  display: block;
+  width: 200px;
+  height: 2px;
+  background: #fff;
+  margin-top: 20px;
+} 
+
+
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-bottom: 50px;
+}
+
+.service-card {
+  background: rgba(18, 18, 18, 0.35); 
+  backdrop-filter: blur(10px); 
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.12); 
+  border-radius: 16px;
+  padding: 35px 30px;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  background: rgba(28, 28, 28, 0.6); 
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.service-icon-img {
+  width: 40px;  
+  height: 40px; 
+  object-fit: contain; 
+  flex-shrink: 0;
+  filter: brightness(0) invert(1);
+}
+
+.service-card__icon {
+  flex-shrink: 0;
+  color: #ffffff;
+}
+
+.service-card__title {
+  font-family: 'Benzin Bold', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.service-card__desc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: hsl(0, 0%, 82%);
+  font-weight: 300;
+  margin: 0;
+}
+
+.services__action {
+  text-align: center;
+}
+
+.services__btn {
+  padding: 20px 45px;
+  text-transform: uppercase;
+  border-radius: 30px;
+  font-size: 22px;
+  font-weight: 700;
+  font-family: "Playfair Display", sans-serif;
+  letter-spacing: -0.53px;
+  color: white;
+  text-shadow: none;
+  background-color: transparent;
+  cursor: pointer;
+  box-shadow: transparent;
+  border: 2px solid white;
+  transition: 0.5s ease;
+  user-select: none;
+  white-space: nowrap;
+  margin-right: 40px;
+  display: inline-block;
+}
+
+.services__btn:hover,
+.services__btn:focus {
+   color: white;
+   background:#7d1e20;
+   border: 1px solid #7d1e20;
+   text-shadow: 0 0 5px white, 0 0 10px white, 0 0 20px white;
+   box-shadow: 0 0 5px #7d1e20, 0 0 20px #7d1e20, 0 0 50px #7d1e20, 0 0 100px #7d1e20;
+}
+
+.faq {
+  position: relative;
+  padding: 100px 20px;
+  color: #fff;
+  background:
+    radial-gradient(circle at 15% 30%, rgba(143, 59, 50, 0.35), transparent 45%),
+    radial-gradient(circle at 85% 75%, rgba(100, 0, 25, 0.35), transparent 45%),
+    #000;
+}
+
+.faq__container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.faq__title {
+font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  color: white;
+  position: relative;
+  padding-bottom: 20px;
+  font-family: "Benzin Bold", Arial, sans-serif;
+  max-width: 1000px;
+}
+
+.faq__title::after {
+content: "";
+  display: block;
+  width: 200px;
+  height: 2px;
+  background: #fff;
+  margin-top: 20px;
+} 
+
+.faq__list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* скляний блок */
+.faq__item {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  transition: background 0.3s ease, 
+  border-color 0.3s ease,
+  box-shadow 0.4s ease;
+  overflow: hidden;
+}
+
+/* 1. Звичайний стан: додаємо плавну зміну тіні */
+.faq__item {
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.4s ease;
+}
+
+/* 2. Наведення на закритий блок: червоне світіння */
+.faq__item:not([open]):hover {
+  background: rgba(128, 0, 32, 0.12);
+  border-color: rgba(170, 20, 50, 0.55);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.15),
+    0 0 25px 2px rgba(150, 10, 40, 0.4),
+    0 0 60px 10px rgba(100, 0, 25, 0.22);
+}
+
+/* 3. Відкритий блок: бордова заливка і рамка, без світіння (як на скріншоті) */
+.faq__item[open] {
+  background: rgba(128, 0, 32, 0.22);
+  border-color: rgba(170, 20, 50, 0.6);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+/* питання */
+.faq__question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 28px;
+  cursor: pointer;
+  list-style: none;
+  font-family: "Benzin Bold", Arial, sans-serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  border-bottom: none !important;
+}
+
+.faq__question::-webkit-details-marker {
+  display: none;
+}
+
+/* плюс, який перетворюється на хрестик */
+.faq__question::after {
+  content: "+";
+  flex-shrink: 0;
+  font-size: 1.6rem;
+  font-weight: 300;
+  line-height: 1;
+  transition: transform 0.3s ease;
+}
+
+.faq__item[open] .faq__question::after {
+  transform: rotate(45deg);
+}
+
+/* відповідь */
+.faq__answer {
+  margin: 0;
+  padding: 0 28px 26px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  font-weight: 300;
+  color: hsl(0 0% 80%);
+}
+
+.faq__item[open] {
+  background: rgba(128, 0, 32, 0.22);               /* бордова заливка скла */
+  border-color: rgba(170, 20, 50, 0.6);             /* червона рамка */
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15);  /* лише блік зверху, без сяйва */
+}
+
+.faq__item[open] .faq__answer {
+  animation: faqFade 0.4s ease;
+}
+
+@keyframes faqFade {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+  .faq__question { padding: 20px; font-size: 0.85rem; }
+  .faq__answer   { padding: 0 20px 22px; }
+}
+
+.faq .faq__item .faq__question,
+.faq .faq__item .faq__question:hover,
+.faq .faq__item .faq__question:focus,
+.faq .faq__item .faq__question:focus-visible,
+.faq .faq__item .faq__question:active {
+  background: transparent !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  outline: none !important;
+  filter: none !important;
+  transform: none !important;
+  border-bottom: none !important;
+}
+
+.reviews {
+  padding: 80px 20px;
+  background-color: black;
+}
+
+.reviews__container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.reviews__title {
+font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  color: white;
+  position: relative;
+  padding-bottom: 20px;
+  font-family: "Benzin Bold", Arial, sans-serif;
+}
+
+.reviews__title::after {
+content: "";
+  display: block;
+  width: 200px;
+  height: 2px;
+  background: #fff;
+  margin-top: 20px;
+} 
+
+.reviews__subtitle {
+  font-family: "Playfair Display", serif;
+  font-size: 18px;
+  text-align: center;
+  color: #a0a0a0;
+  margin-bottom: 50px;
+  font-style: italic;
+}
+
+.reviews__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.reviews__card {
+  background-color: #222225; 
+  border: 1px solid #333336;  
+  border-radius: 12px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.reviews__card:hover {
+  transform: translateY(-6px);
+  border-color: #7d1e20; 
+  box-shadow: 0 0 15px rgba(125, 30, 32, 0.4), 0 0 30px rgba(125, 30, 32, 0.2);
+}
+
+.reviews__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.reviews__name {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+}
+
+.reviews__stars {
+  color: #7d1e20; 
+  font-size: 18px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px rgba(125, 30, 32, 0.6);
+}
+
+.reviews__text {
+  font-family: "Playfair Display";
+  font-size: 15px;
+  line-height: 1.6;
+  color: #cccccc; 
+  margin: 0;
+}
+/*контакти*/
+.contacts {
+  padding: 100px 20px;
+  color: #fff;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(143, 59, 50, 0.3), transparent 45%),
+    radial-gradient(circle at 10% 85%, rgba(100, 0, 25, 0.3), transparent 45%),
+    #000;
+}
+
+.contacts__container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.contacts__title {
+font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  color: white;
+  position: relative;
+  padding-bottom: 20px;
+  font-family: "Benzin Bold", Arial, sans-serif;
+}
+
+.contacts__title::after {
+content: "";
+  display: block;
+  width: 200px;
+  height: 2px;
+  background: #fff;
+  margin-top: 20px;
+} 
+
+.contacts__lead {
+  max-width: 700px;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  font-weight: 300;
+  color: hsl(0 0% 75%);
+  margin: 0 0 50px;
+}
+
+.contacts__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.contacts__info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* скляна картка */
+.contacts__card {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 22px 24px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.contacts__card:hover {
+  background: rgba(128, 0, 32, 0.14);
+  border-color: rgba(170, 20, 50, 0.55);
+}
+
+.contacts__icon {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: rgba(128, 0, 32, 0.3);
+  color: #e0566f;
+}
+
+.contacts__label {
+  display: block;
+  font-family: "Benzin Bold", Arial, sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: hsl(0 0% 60%);
+  margin-bottom: 6px;
+}
+
+.contacts__text {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: #fff;
+}
+
+.contacts__text a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contacts__text a:hover {
+  color: #e0566f;
+}
+
+/* кнопка Instagram */
+.contacts__insta {
+  align-self: flex-start;
+  padding: 16px 24px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  color: hsl(0 0% 75%);
+  text-decoration: none;
+  transition: background 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.contacts__insta strong {
+  color: #fff;
+  margin-left: 6px;
+}
+
+.contacts__insta:hover {
+  background: rgba(128, 0, 32, 0.25);
+  border-color: rgba(170, 20, 50, 0.6);
+}
+
+/* фото студії */
+.contacts__photo {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.contacts__photo img {
+  position: static;
+  inset: 0;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  filter: grayscale(20%) contrast(1.05);
+}
+
+.contacts__photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.45), transparent 50%);
+  pointer-events: none;
+}
+
+.site-footer {
+  background-color: white; 
+  color: black;
+  padding: 60px 20px 40px 20px;
+  font-family: "Playfair Display";
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* ГОЛОВНИЙ КОНТЕЙНЕР */
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;                  
+  justify-content: space-between; 
+  align-items: flex-start;        
+  gap: 40px;                     
+  flex-wrap: wrap;                
+}
+
+/* Стилі для кожної з 3 колонок */
+.footer-col {
+  flex: 1;
+  min-width: 260px;
+}
+
+/* Логотип */
+.footer-logo {
+  max-width: 350px;
+  margin-bottom: 15px;
+  display: block;
+}
+
+/* Опис під логотипом */
+.footer-description {
+  color:#333336;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Заголовки колонок (НАВІГАЦІЯ, КОНТАКТИ) */
+.footer-col h4 {
+  font-size: 16px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  color: black;
+}
+
+/* Навігаційний список */
+.footer-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-nav li {
+  margin-bottom: 10px;
+}
+
+.footer-nav a {
+  color: black;
+  text-decoration: none;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+  color:darkred;
+}
+
+.footer-contacts .contact-item {
+  display: flex;                  
+  align-items: flex-start;        
+  gap: 12px;                      
+  color: black;
+  font-size: 14px;
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+
+.footer-icon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  margin-top: 2px;                
+  flex-shrink: 0;
+}
+
+.footer-contacts a {
+  color: black;
+  text-decoration: none;
+}
+
+.footer-contacts a:hover {
+  text-decoration: underline;
+}
+
+
+.booking {
+  margin: auto;
+  width: min(92vw, 460px);
+  max-height: 92vh;
+  overflow-y: auto;
+  padding: 32px 28px;
+  color: #fff;
+  border: 1px solid #7d1e20;
+  border-radius: 16px;
+  font-family: "Playfair Display", sans-serif;
+   /* скло */
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 20px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.25),
+    0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.booking::backdrop {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.booking[open] {
+  animation: bookingIn 0.3s ease;
+}
+
+@keyframes bookingIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.booking__close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.booking__close:hover { color: #e0566f; }
+
+.booking__title {
+  font-family: "Benzin Bold", Arial, sans-serif;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.booking__title::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 2px;
+  background: #fff;
+  margin: 12px 0;
+}
+
+.booking__lead {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: hsl(0 0% 80%);
+  margin-bottom: 20px;
+}
+
+.booking__label {
+  display: block;
+  margin: 14px 0 6px;
+  font-size: 0.7rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: hsl(0 0% 60%);
+}
+
+.booking__input {
+  width: 100%;
+  padding: 12px 14px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  color: #fff;
+  font: inherit;
+  font-size: 0.95rem;
+  color-scheme: dark;
+}
+
+.booking__input:focus {
+  outline: none;
+  border-color: #7d1e20;
+}
+
+.booking__textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.booking__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.booking__check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 18px 0;
+  font-size: 0.85rem;
+  color: hsl(0 0% 80%);
+  cursor: pointer;
+}
+
+.booking__check input {
+  accent-color: #7d1e20;
+  width: 18px;
+  height: 18px;
+}
+
+.booking__submit {
+  width: 100%;
+  padding: 14px;
+  background: #7d1e20;
+  border: 1px solid #7d1e20;
+  border-radius: 30px;
+  color: #fff;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.5s ease;
+}
+
+.booking__submit:hover,
+.booking__submit:focus-visible,
+.booking__submit:active {
+  color: white;
+  background: #7d1e20;
+  border: 1px solid #7d1e20;
+  outline: none;
+  text-shadow: 0 0 5px white, 0 0 10px white, 0 0 20px white;
+  box-shadow: 0 0 5px #7d1e20, 0 0 20px #7d1e20, 0 0 50px #7d1e20, 0 0 100px #7d1e20;
+}
+
+.booking__submit:active {
+  transform: scale(0.98);
+}
+
+.booking__status {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 0.9rem;
+  min-height: 1.2em;
+}
+
+@media (max-width: 480px) {
+  .booking__row { grid-template-columns: 1fr; }
+}
+
+
+/* ================= MOBILE VERSION ================= */
+
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Кнопка бургер-меню (прихована на десктопі) */
+.burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0;
+  z-index: 1002;
+}
+
+.burger span {
+  display: block;
+  width: 26px;
+  height: 2px;
+  background: var(--dark);
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.burger.is-open span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.burger.is-open span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger.is-open span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* ================= ПЛАНШЕТИ ТА НОУТБУКИ (до 1200px) ================= */
+@media (max-width: 1200px) {
+  .logo {
+    background: #fff;
+    padding-block: 8px;
+  }
+
+  .logo__container {
+    position: relative;
+    padding: 0 16px !important;
+  }
+
+  .logo__nav {
+    padding: 8px 0;
+    gap: 14px;
+  }
+
+  .img__logo {
+    width: 170px;
+  }
+
+  .burger {
+    display: flex;
+    margin-left: auto;
+  }
+
+  .logo__list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 10px 24px 20px;
+    background: #fff;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    z-index: 1001;
+  }
+
+  .logo__list.is-open {
+    display: flex;
+  }
+
+  .logo__list-item {
+    width: 100%;
+  }
+
+  .logo__list-link {
+    display: block;
+    padding: 14px 0;
+    font-size: 17px;
+    border-bottom: 1px solid #eee;
+  }
+
+  .logo__list-link::after {
+    display: none;
+  }
+
+  .logo__button {
+    padding: 12px 22px;
+    font-size: 14px;
+  }
+
+  .contacts__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ================= СМАРТФОНИ (до 768px) ================= */
+@media (max-width: 768px) {
+  /* Шапка */
+  .img__logo {
+    width: 135px;
+    max-width: 48vw;
+  }
+
+  .logo__button {
+    display: none; /* Кнопка дублюється в Hero, тому в шапці звільняємо місце */
+  }
+
+  /* Перший екран (Hero) */
+  .hero {
+    min-height: calc(100svh - 60px);
+    padding: 40px 20px;
+  }
+
+  .hero__text {
+    width: 100%;
+    gap: 16px;
+  }
+
+  .hero__title {
+    font-size: clamp(1.8rem, 8vw, 2.6rem);
+    line-height: 1.25;
+    margin-bottom: 12px;
+  }
+
+  .hero__desk {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 24px;
+  }
+
+  .hero__button,
+  .services__btn {
+    padding: 15px 28px;
+    font-size: 15px;
+    margin: 0;
+    white-space: normal;
+    width: 100%;
+    max-width: 320px;
+    text-align: center;
+  }
+
+  /* Загальні відступи секцій */
+  .about,
+  .portfolio,
+  .faq,
+  .reviews,
+  .contacts {
+    padding: 55px 0;
+  }
+
+  .services {
+    padding: 60px 18px;
+  }
+
+  .about__container,
+  .portfolio__container,
+  .faq__container,
+  .reviews__container,
+  .contacts__container {
+    padding: 0 18px;
+  }
+
+  /* Заголовки секцій */
+  .about__title,
+  .portfolio__title,
+  .services__title,
+  .faq__title,
+  .reviews__title,
+  .contacts__title {
+    font-size: clamp(1.6rem, 7vw, 2.3rem);
+    letter-spacing: 0.5px;
+    line-height: 1.25;
+    margin-bottom: 28px;
+    padding-bottom: 14px;
+  }
+
+  .about__title::after,
+  .portfolio__title::after,
+  .services__title::after,
+  .faq__title::after,
+  .reviews__title::after,
+  .contacts__title::after {
+    width: 100px;
+    margin-top: 12px;
+  }
+
+  /* Про нас */
+  .about__content {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .about__image-box {
+    display: block;
+    width: 100%;
+  }
+
+  .about__img {
+    max-width: 100%;
+  }
+
+  .about__desc {
+    font-size: 1rem;
+    line-height: 1.65;
+    text-align: left;
+    padding-left: 16px;
+  }
+
+  .about__stats {
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 28px;
+  }
+
+  .about__stats strong {
+    font-size: 1.6rem;
+  }
+
+  .about__stats span {
+    font-size: 0.75rem;
+  }
+
+  /* Портфоліо */
+  .portfolio__text {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+  }
+
+  .swiper.portfolio__swiper {
+    overflow: hidden;
+    margin-top: 24px;
+  }
+
+  /* Послуги */
+  .services__grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .service-card {
+    padding: 22px 18px;
+    gap: 14px;
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .service-icon-img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .service-card__title {
+    font-size: 0.95rem;
+  }
+
+  .service-card__desc {
+    font-size: 0.9rem;
+  }
+
+  /* FAQ */
+  .faq__list {
+    gap: 12px;
+  }
+
+  .faq__question {
+    padding: 18px;
+    font-size: 0.85rem;
+    gap: 12px;
+    line-height: 1.45;
+  }
+
+  .faq__answer {
+    padding: 0 18px 20px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  /* Відгуки */
+  .reviews__subtitle {
+    font-size: 15px;
+    margin-bottom: 28px;
+  }
+
+  .reviews__grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .reviews__card {
+    padding: 22px 18px;
+  }
+
+  .reviews__name {
+    font-size: 18px;
+  }
+
+  .reviews__text {
+    font-size: 14px;
+  }
+
+  /* Контакти */
+  .contacts__lead {
+    font-size: 1rem;
+    margin-bottom: 28px;
+  }
+
+  .contacts__card {
+    padding: 18px;
+    gap: 14px;
+  }
+
+  .contacts__icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .contacts__text {
+    font-size: 0.95rem;
+    overflow-wrap: anywhere;
+  }
+
+  .contacts__insta {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Футер */
+  .site-footer {
+    padding: 40px 18px 30px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .footer-col {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .footer-logo {
+    width: 210px;
+  }
+
+  /* Модальне вікно запису */
+  .booking {
+    width: calc(100% - 28px);
+    max-height: 90svh;
+    padding: 26px 18px;
+  }
+
+  .booking__title {
+    font-size: 1.2rem;
+  }
+
+  .booking__row {
+    grid-template-columns: 1fr;
+  }
+
+  .booking__input {
+    font-size: 16px; /* Запобігає автоматичному зуму на iPhone при кліку на поле */
+  }
+}
+
+/* ================= ДУЖЕ МАЛІ ЕКРАНИ (до 380px) ================= */
+@media (max-width: 380px) {
+  .img__logo {
+    width: 115px;
+  }
+
+  .hero__title {
+    font-size: 1.65rem;
+  }
+
+  .about__title,
+  .portfolio__title,
+  .services__title,
+  .faq__title,
+  .reviews__title,
+  .contacts__title {
+    font-size: 1.4rem;
+  }
+
+  .service-card {
+    flex-direction: column;
+    padding: 18px 15px;
+  }
+}
+/* Усі звичайні фото не виходять за межі контейнера */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  /* Забороняємо grid/flex елементам розтягуватися ширше екрана */
+  .about__content,
+  .about__image-box,
+  .about__text-box,
+  .portfolio__container,
+  .swiper.portfolio__swiper,
+  .swiper-wrapper,
+  .swiper-slide,
+  .contacts__grid,
+  .contacts__photo {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  /* Фото майстрині в "Про мене" */
+  .about__img {
+    width: 100%;
+    max-width: 320px;
+    max-height: 360px;
+    object-fit: cover;
+    margin: 0 auto;
+  }
+
+  /* Картки робіт у слайдері портфоліо */
+  .portfolio__swiper .swiper-slide img {
+    width: 100%;
+    max-height: 340px;
+    object-fit: cover;
+  }
+
+  /* Фото студії в контактах */
+  .contacts__photo img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+  }
+
+  /* Логотипи */
+  .img__logo {
+    width: 120px;
+    max-width: 100%;
+  }
+
+  .footer-logo {
+    width: 180px;
+    max-width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  html,
+  body {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: clip !important;
+  }
+
+  .logo__container,
+  .logo__nav,
+  .hero,
+  .hero__conatiner,
+  .hero__container,
+  .hero__content,
+  .hero__text {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  .logo__nav {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 10px 0 !important;
+  }
+
+  .hero {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    padding: 40px 16px !important;
+  }
+
+  .hero__title,
+  .hero__desk {
+    max-inline-size: 100% !important;
+    max-width: 100% !important;
+    text-wrap: normal !important;
+    overflow-wrap: break-word !important;
+  }
+}

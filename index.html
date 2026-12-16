@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luna Ink</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="shortcut icon" href="images/favicon.svg" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo__container">
+      <nav class="logo__nav">
+        <img src="./images/logol.png" class="img__logo">
+        <ul class="logo__list">
+          <li class="logo__list-item">
+            <a class="logo__list-link active" href="#home">Головна</a>
+          </li>
+          <li class="logo__list-item">
+            <a class="logo__list-link" href="#about">Про мене</a>
+          </li>
+          <li class="logo__list-item">
+            <a class="logo__list-link" href="#portfolio">Портфоліо</a>
+          </li>
+          <li class="logo__list-item">
+            <a class="logo__list-link" href="#services">Послуги</a>
+          </li>
+           <li class="logo__list-item">
+            <a class="logo__list-link" href="#faq">FAQ</a>
+          </li>
+           <li class="logo__list-item">
+            <a class="logo__list-link" href="#reviews">Відгуки</a>
+          </li>
+          <li class="logo__list-item">
+            <a class="logo__list-link" href="#contacts">Контакти і запис</a>
+          </li>
+        </ul>
+          <a class="logo__button" href="#contacts" data-open-modal>ЗАПИС</a>
+          <button class="burger" type="button" aria-label="Відкрити меню">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__conatiner">
+        <div class="hero__content">
+          <div class="hero__text">
+            <h1 class="hero__title">
+              Tattoo Salon Luna Ink
+            </h1>
+            <p class="hero__desk">Місце, де мрії набувають форми.<br>
+              Індивідуальні ескізи, художні майстри, турбота про кожну деталь.</p>
+          </div>
+          <div class="hero__buttons">
+            <a class="hero__button" href="#contacts" data-open-modal>ЗАПИС</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div class="about__container">
+        <h2 class="about__title">Про мене</h2>
+        <div class="about__content">
+          <div class="about__image-box">
+            <img src="images/tatoo.master.jpg" alt="Тату-майстриня" class="about__img" width="400px">
+          </div>
+          <div class="about__text-box">
+            <p class="about__desc">
+              Я — професійна тату-майстриня, яка допомагає перетворити ідеї на унікальні татуювання.
+              Створюю унікальні ескізи, які підкреслюють вашу індивідуальність.
+              Працюю стерильно, якісно та з турботою про кожну деталь.
+              Займаюсь як важкими, так і мінімалістичними простими татуюваннями.
+            </p>
+            <ul class="about__stats">
+              <li><strong>5+</strong><span>Років досвіду</span></li>
+              <li><strong>300+</strong><span>Робіт</span></li>
+              <li><strong>100%</strong><span>Стерильність</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="portfolio" id="portfolio">
+  <div class="portfolio__container">
+    <h2 class="portfolio__title">Портфоліо</h2>
+
+    <div class="portfolio__text-box">
+      <p class="portfolio__text">
+        Наразі працюю під будь-який запит клієнта, незважаючи на складність Вашого тату.
+        Можу допомогти з втіленням Ваших ідей, намалювавши Ваше тату,
+        або ж Ви можете ознайомитись з каталогом.
+      </p>
+    </div>
+
+    <div class="swiper portfolio__swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="images/work1.jpg" alt="Тату-робота 1"></div>
+        <div class="swiper-slide"><img src="images/work2.jpg" alt="Тату-робота 2"></div>
+        <div class="swiper-slide"><img src="images/work3.jpg" alt="Тату-робота 3"></div>
+        <div class="swiper-slide"><img src="images/work4.jpg" alt="Тату-робота 4"></div>
+        <div class="swiper-slide"><img src="images/work5.jpg" alt="Тату-робота 5"></div>
+        <div class="swiper-slide"><img src="images/work6.jpg" alt="Тату-робота 6"></div>
+        <div class="swiper-slide"><img src="images/work7.jpg" alt="Тату-робота 7"></div>
+        <div class="swiper-slide"><img src="images/work8.jpg" alt="Тату-робота 8"></div>
+        <div class="swiper-slide"><img src="images/work9.jpg" alt="Тату-робота 9"></div>
+        <div class="swiper-slide"><img src="images/work10.jpg" alt="Тату-робота 10"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="services" id="services">
+  <div class="services__overlay"></div> <!-- Тіньове затемнення для фону -->
+  <div class="services__container">
+    <h2 class="services__title">ПОСЛУГИ</h2>
+    <div class="services__grid">
+      <div class="service-card">
+        <div class="service-card__icon">
+          <img src="images/sparkles.svg"alt="Ескіз" class="service-icon-img">
+        </div>
+        <div class="service-card__content">
+          <h3 class="service-card__title">УНІКАЛЬНИЙ ЕСКІЗ</h3>
+          <p class="service-card__desc">
+            Розробка індивідуального дизайну за вашими ідеями, що підкреслює вашу індивідуальність.
+          </p>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon">
+          <img src="images/pencil-sparkles.svg" alt="Тату" class="service-icon-img">
+        </div>
+        <div class="service-card__content">
+          <h3 class="service-card__title">ПРОФЕСІЙНЕ ТАТУ</h3>
+          <p class="service-card__desc">
+            Якісне нанесення татуювань будь-якої складності — від важких до мінімалістичних та простих.
+          </p>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon">
+          <img src="images/heart-pulse.svg" alt="Безпека" class="service-icon-img">
+        </div>
+        <div class="service-card__content">
+          <h3 class="service-card__title">СТЕРИЛЬНІСТЬ І БЕЗПЕКА</h3>
+          <p class="service-card__desc">
+            Робота в стерильних умовах з дотриманням усіх санітарних норм та турботою про кожну деталь.
+          </p>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-card__icon">
+         <img src="images/lotus-flower-svgrepo-com.svg" alt="Кавер-ап" class="service-icon-img"> 
+        </div>
+        <div class="service-card__content">
+          <h3 class="service-card__title">КАВЕР-АП І РЕСТАВРАЦІЯ</h3>
+          <p class="service-card__desc">
+            Перетворення або оновлення старих татуювань на нові шедеври.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="services__action">
+      <a href="#contact" class="services__btn" data-open-modal>ЗАМОВИТИ КОНСУЛЬТАЦІЮ</a>
+    </div>
+  </div>
+</section>
+<section class="faq" id="faq">
+  <div class="faq__container">
+    <h2 class="faq__title">FAQ</h2>
+
+    <div class="faq__list">
+      <details class="faq__item" name="faq">
+        <summary class="faq__question">Чи це боляче?</summary>
+        <p class="faq__answer">
+          Відчуття залежать від місця на тілі та вашого індивідуального больового порогу.
+          Сучасні матеріали та легка рука майстра мінімізують дискомфорт. Більшість клієнтів
+          порівнюють процес із легким подряпуванням або поколюванням.
+        </p>
+      </details>
+
+      <details class="faq__item" name="faq">
+        <summary class="faq__question">Як підготуватися до сеансу?</summary>
+        <p class="faq__answer">
+          За добу до сеансу відмовтеся від алкоголю та енергетиків. Добре виспіться, щільно
+          поїдьте перед візитом і надягніть зручний, вільний одяг, який не тиснутиме на місце
+          майбутнього татуювання.
+        </p>
+      </details>
+
+      <details class="faq__item" name="faq">
+        <summary class="faq__question">Як правильно доглядати за татуюванням?</summary>
+        <p class="faq__answer">
+          Після сеансу ви отримаєте детальну інструкцію та всі рекомендації щодо загоєння.
+          Головне — дотримуватися гігієни, використовувати спеціальні захисні плівки або мазі
+          та утримуватися від розпарювання (басейни, сауни) у перші дні.
+        </p>
+      </details>
+
+      <details class="faq__item" name="faq">
+        <summary class="faq__question">Яка мінімальна вартість сеансу?</summary>
+        <p class="faq__answer">
+          Вартість залежить від складності, деталізації, розміру та часу виконання роботи.
+          Мінімальна ціна татуювання у нашій студії стартує від 1500 грн. Точну вартість
+          ескізу ми завжди обговорюємо на попередній консультації.
+        </p>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="reviews" id="reviews">
+  <div class="reviews__container">
+    <h2 class="reviews__title">Відгуки клієнтів</h2>
+    <p class="reviews__subtitle">Що кажуть ті, хто вже зробив татуювання</p>
+
+    <div class="reviews__grid">
+      <div class="reviews__card">
+        <div class="reviews__header">
+          <div class="reviews__author">
+            <h3 class="reviews__name">Олена М.</h3>
+            <span class="reviews__stars">★★★★★</span>
+          </div>
+        </div>
+        <p class="reviews__text">
+          Неймовірна робота! Майстер втілив мою ідею навіть краще, ніж я уявляла. Все максимально стерильно, акуратно та майже безболісно.
+        </p>
+      </div>
+      <div class="reviews__card">
+        <div class="reviews__header">
+          <div class="reviews__author">
+            <h3 class="reviews__name">Андрій К.</h3>
+            <span class="reviews__stars">★★★★★</span>
+          </div>
+        </div>
+        <p class="reviews__text">
+          Робив свій перший рукав у Luna Ink. Лінії чіткі, деталізація вражає. Атмосфера в студії супер комфортна. Обов’язково повернусь ще!
+        </p>
+      </div>
+
+      <div class="reviews__card">
+        <div class="reviews__header">
+          <div class="reviews__author">
+            <h3 class="reviews__name">Марія В.</h3>
+            <span class="reviews__stars">★★★★★</span>
+          </div>
+        </div>
+        <p class="reviews__text">
+          Дякую за індивідуальний підхід та допомогу з ескізом! Консультація була розгортаною, а загоєння пройшло дуже швидко за порадами майстра.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="contacts" id="contacts">
+  <div class="contacts__container">
+    <h2 class="contacts__title">Контакти <span>і запис</span></h2>
+    <p class="contacts__lead">
+      Маєте ідею або питання? Телефонуйте, пишіть або заходьте на консультацію,
+      я завжди рада обговорити Ваше майбутнє татуювання.
+    </p>
+    <div class="contacts__grid">
+      <div class="contacts__info">
+        <div class="contacts__card">
+          <div class="contacts__icon">
+            <img src="images/location.svg" alt="" class="contacts__icon-img">
+  </div>
+  <div>
+    <span class="contacts__label">Адреса</span>
+    <p class="contacts__text">
+       <a href="https://maps.app.goo.gl/EgAcd31Bjp1z4L8x6" target="_blank" rel="noopener">
+      вулиця Персикова 8, місто Мукачево, 89600</p>
+      </a>
+  </div>
+</div>
+<div class="contacts__card">
+  <div class="contacts__icon">
+    <img src="images/phone.svg" alt="" class="contacts__icon-img">
+  </div>
+  <div>
+    <span class="contacts__label">Телефон</span>
+    <p class="contacts__text"><a href="tel:+380000000000">+380 08 008 08 08</a></p>
+  </div>
+</div>
+
+<div class="contacts__card">
+  <div class="contacts__icon">
+    <img src="images/email.svg" alt="" class="contacts__icon-img">
+  </div>
+  <div>
+    <span class="contacts__label">Email</span>
+    <p class="contacts__text"><a href="mailto:miha.kseniia@gmail.com">lunaink@gmail.com</a></p>
+  </div>
+</div>
+
+<div class="contacts__card">
+  <div class="contacts__icon">
+    <img src="images/clock.svg" alt="" class="contacts__icon-img">
+  </div>
+  <div>
+    <span class="contacts__label">Графік роботи</span>
+    <p class="contacts__text">Пн–Пт: 10:00–20:00<br>Сб: 11:00–18:00<br>Нд: вихідний</p>
+  </div>
+</div>
+<a class="contacts__insta" href="https://instagram.com/disortsalon" target="_blank" rel="noopener">
+          Instagram <strong>@luna.ink</strong>
+        </a>
+      </div>
+
+      <div class="contacts__photo">
+        <img src="images/photo (1) копія.png" alt="Студія Luna Ink">
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-container">
+    
+    <!-- Колонка 1: Логотип і короткий опис -->
+    <div class="footer-col footer-about">
+      <img src="images/logol.png" alt="Luna Ink Logo" class="footer-logo">
+      <p class="footer-description">
+        Luna Ink — якісне художнє татуювання, перекриття та розробка індивідуальних ескізів. Створи свій унікальний стиль.
+      </p>
+    </div>
+
+                                                              <!-- Колонка 2: Навігація -->
+    <div class="footer-col footer-nav">
+      <h4>НАВІГАЦІЯ</h4>
+      <ul>
+        <li><a href="#home">Головна</a></li>
+        <li><a href="#about">Про мене</a></li>
+        <li><a href="#portfolio">Портфоліо</a></li>
+        <li><a href="#services">Сервіси</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#reviews">Відгуки</a></li>
+        <li><a href="#contacts">Контакти</a></li>
+      </ul>
+    </div>
+
+    <!-- Колонка 3: Контакти та робочі години -->
+    <div class="footer-col footer-contacts">
+      <h4>КОНТАКТИ</h4>
+      <p class="contact-item">
+        <img src="images/location.svg" alt="Адреса" class="footer-icon">
+        <strong>Адреса:</strong>
+        <a href="https://maps.app.goo.gl/EgAcd31Bjp1z4L8x6" target="_blank" rel="noopener">вулиця Персикова 8, місто Мукачево, 89600</a>
+      </p>
+      <p class="contact-item">
+        <img src="images/phone.svg" alt="Телефон" class="footer-icon">
+        <strong>Телефон:</strong> <a href="tel:+380080080808">+380 08 008 08 08</a>
+      </p>
+
+      <p class="contact-item">
+        <img src="images/instagram-svgrepo-com.svg" alt="Інстаграм" class="footer-icon">
+        <strong>Instagram:</strong> <a href="https://instagram.com/disortsalon" target="_blank" rel="noopener">@luna.ink</a>
+      </p>
+      <p class="contact-item">
+        <img src="images/clock.svg" alt="Графік" class="footer-icon">
+        <strong>Години роботи:</strong>Пн–Пт: 10:00–20:00<br>Сб: 11:00–18:00<br>Нд: вихідний
+      </p>
+      <p class="contact-item">
+        <img src="images/email.svg" alt="Електронна пошта" class="footer-icon">
+        <strong>E-mail:</strong> <a href="mailto:miha.kseniia@gmail.com">lunaink@gmail.com</a>
+      </p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+  </div>
+</footer>
+<dialog class="booking" id="bookingModal">
+  <button class="booking__close" type="button" aria-label="Закрити" data-close-modal>&times;</button>
+
+  <h2 class="booking__title">Запис на сеанс</h2>
+  <p class="booking__lead">Залиште дані, і я зв’яжуся з вами, щоб уточнити деталі та дату.</p>
+
+  <form class="booking__form" id="bookingForm" action="https://formspree.io/f/meagkpgv" method="POST">
+    <label class="booking__label" for="b-name">Ім’я</label>
+    <input class="booking__input" id="b-name" name="name" type="text" placeholder="Ваше ім’я" required>
+
+    <label class="booking__label" for="b-phone">Телефон</label>
+    <input class="booking__input" id="b-phone" name="phone" type="tel" placeholder="+380 __ ___ __ __" required>
+
+    <div class="booking__row">
+      <div>
+        <label class="booking__label" for="b-date">Бажана дата</label>
+        <input class="booking__input" id="b-date" name="date" type="date">
+      </div>
+      <div>
+        <label class="booking__label" for="b-place">Місце на тілі</label>
+        <input class="booking__input" id="b-place" name="place" type="text" placeholder="Передпліччя">
+      </div>
+    </div>
+
+    <label class="booking__label" for="b-idea">Ваша ідея</label>
+    <textarea class="booking__input booking__textarea" id="b-idea" name="idea" placeholder="Опишіть ескіз, розмір, стиль"></textarea>
+
+    <label class="booking__check">
+      <input type="checkbox" required>
+      <span>Погоджуюсь на обробку моїх даних</span>
+    </label>
+
+    <button class="booking__submit" type="submit">Надіслати заявку</button>
+    <p class="booking__status" id="bookingStatus" role="status"></p>
+  </form>
+</dialog>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
